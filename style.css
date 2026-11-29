@@ -94,6 +94,7 @@ h1 { margin: 0; font-size: clamp(40px, 7.4vw, 92px); line-height: 1.04; letter-s
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* ---------- 큰 제목만 리틱체 그림(type/h1.webp — 글꼴 파일은 올리지 않음) ---------- */
+h1 .eyebrow { display: block; line-height: 1.6; }   /* 2026-11-29 검색: 큰 제목(h1)에 "에듀파인 부스터" 글자를 넣음 — 보이는 모양은 그대로 */
 h1 img { display: block; margin: 0 auto; width: min(100%, 520px); height: auto; }
 .hero-stores { justify-content: center; margin: 36px 0 44px; }
 
